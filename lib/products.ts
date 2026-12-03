@@ -420,4 +420,16 @@ export const products: Product[] = [
     playstore: 'https://play.google.com/store/apps/developer?id=App+Axis+Lab',
     privacyPolicy: '/reversevoice_privacy',
   },
+  {
+    id: '35',
+    title: 'Voice Lock',
+    category: 'Tools & Utilities',
+    filterCategory: 'apps',
+    desc: 'Unlock your Android phone with a spoken passphrase and lock it with a voice command, with PIN, pattern or fingerprint backup, lock screen themes and AI voice notes. Your voiceprint stays on your device.',
+    img: '/image/logo.png',
+    features: ['Voice Unlock & Voice Lock Command', 'PIN, Pattern & Fingerprint Backup', 'Lock Screen Themes & Quotes', 'AI Voice Notes with Summaries'],
+    tech: ['Kotlin', 'Android SDK', 'Firebase', 'AdMob', 'RevenueCat'],
+    playstore: 'https://play.google.com/store/apps/developer?id=App+Axis+Lab',
+    privacyPolicy: '/voice_lock_privacy_policy',
+  },
 ]
