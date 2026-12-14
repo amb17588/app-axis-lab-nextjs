@@ -432,4 +432,16 @@ export const products: Product[] = [
     playstore: 'https://play.google.com/store/apps/developer?id=App+Axis+Lab',
     privacyPolicy: '/voice_lock_privacy_policy',
   },
+  {
+    id: '36',
+    title: 'AI Interior Design',
+    category: 'Lifestyle',
+    filterCategory: 'apps',
+    desc: 'Photograph a room, exterior or garden, pick a style and get an AI-generated redesign, with furniture replacement, cleanup, wall and floor restyling tools and an AI design assistant.',
+    img: '/image/logo.png',
+    features: ['AI Room, Exterior & Garden Redesign', 'Furniture, Wall & Floor Editing Tools', 'AI Design Assistant Chat', 'No Account Required'],
+    tech: ['Kotlin', 'Android SDK', 'Firebase', 'AdMob', 'RevenueCat'],
+    playstore: 'https://play.google.com/store/apps/developer?id=App+Axis+Lab',
+    privacyPolicy: '/interior_design_privacy',
+  },
 ]
