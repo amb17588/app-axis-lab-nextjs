@@ -444,4 +444,16 @@ export const products: Product[] = [
     playstore: 'https://play.google.com/store/apps/developer?id=App+Axis+Lab',
     privacyPolicy: '/interior_design_privacy',
   },
+  {
+    id: '37',
+    title: 'Audio Sticker',
+    category: 'Tools & Utilities',
+    filterCategory: 'apps',
+    desc: 'Record or import a short audio clip, trim it, add a voice effect and save it as a sticker you can share to WhatsApp and other apps. No account, no ads, and your stickers stay on your device.',
+    img: '/image/logo.png',
+    features: ['Record or Import Audio Clips', 'Trim & Voice Effects', 'Share Stickers via WhatsApp & More', 'No Account, Stickers Stay on Device'],
+    tech: ['Kotlin', 'Android SDK', 'RevenueCat'],
+    playstore: 'https://play.google.com/store/apps/developer?id=App+Axis+Lab',
+    privacyPolicy: '/audio_sticker_privacy',
+  },
 ]
